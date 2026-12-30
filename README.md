@@ -17,7 +17,9 @@
 **Customer Support Executive & Team Leader** · Niftel Communications Pvt. Ltd.<br>
 November 2025 – June 2026
 
-I led the support team and handled inbound and outbound calls. When a complaint needed help from another department, I made sure the customer knew what would happen next and followed up until we resolved it.
+I led the support team and handled inbound and outbound calls. When a complaint needed help from another department, I explained the next step to the customer and stayed in touch until we resolved it.
+
+`Team leadership` `Complaint resolution` `Customer follow-up` `Cross-team coordination`
 
 [More about my work at Niftel →](https://akhandxsingh.github.io/#experience)
 
@@ -25,7 +27,9 @@ I led the support team and handled inbound and outbound calls. When a complaint 
 
 **Full-Stack Android Engineer** · Independent projects
 
-I built [Krystra Music](https://krystra-music-site.vercel.app/), an Android player for streaming and offline listening. I wanted people to hear spatial audio before installing the app, so I made [Sound Studio](https://akhandxsingh.github.io/work/sound-studio/). Put on headphones and drag the dot to move the sound around you.
+I built [Krystra Music](https://krystra-music-site.vercel.app/), an Android player for streaming and offline listening. I made [Sound Studio](https://akhandxsingh.github.io/work/sound-studio/) so people could try spatial audio before installing the app. Put on headphones and drag the dot to move the sound around you.
+
+`Android` `AOSP` `React` `TypeScript` `Web Audio API` `Git`
 
 <details>
 <summary><b>My custom ROM builds · 9 for realme 3 Pro and 4 for Redmi Note 10 Pro</b></summary>
